@@ -10,7 +10,7 @@ I also have a Tailwind configuration file at `tailwind.config.js` which sets the
 ## Served from the Mac mini (from 2026-12)
 
 `site/` holds the built site that the Mac serves: on 2026-12-17 it was the exact build Netlify served
-(downloaded with `site-tools/scripts/live-files.py omid-pizza omid-pizza --fetch`). To change the site,
+(downloaded from Netlify before its project was deleted). To change the site,
 edit `source/`, build with Middleman (`bundle exec middleman build`), replace `site/` with `build/`
 (`rsync -a --delete build/ site/`, then copy `source/netlify-redirects` to `site/_redirects`), commit, and
 publish with `site-tools/scripts/publish.py omid-pizza`.
